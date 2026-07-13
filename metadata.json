@@ -1,0 +1,6 @@
+{
+  "name": "SpaceSoftware Portfolio",
+  "description": "High-tech B2B landing page and portfolio for SpaceSoftware Ltd., showcasing advanced AI pipelines, earth observation solutions, and enterprise infrastructure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
